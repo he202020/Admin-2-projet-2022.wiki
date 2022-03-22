@@ -15,10 +15,10 @@ Ce wiki est un template qui vous est proposé afin de réaliser le wiki document
 
 |   | DNS  | Web  | Services internes  | Mail  | VoIP  | Prototype   |
 |---|---|---|---|---|---|---|
-| **Analyse**  | Antoine  | Ines  | Pauline  | Antoine  | Ines  | Pauline  |
-| **Configuration**  | Pauline | Antoine | Ines | Pauline  | Antoine  |  Ines |
-| **Documentation**  |  Ines | Pauline | Antoine  |  Ines |  Pauline |  Antoine |
-| **Sécurisation**  | Antoine | Ines | Pauline  | Antoine  |  Ines |  Pauline |
+| **Analyse**  | Antoine 2  | Ines 3  | Pauline 2  | Antoine 3 | Ines 2 | Pauline 3 |
+| **Configuration**  | Pauline 2 | Antoine 2 | Ines 3 | Pauline 3 | Antoine 3 |  Ines 2 |
+| **Documentation**  | Ines 2 | Pauline 3 | Antoine 3 |  Ines 3 |  Pauline 2 |  Antoine 2 |
+| **Sécurisation**  | Antoine 2 | Ines 3 | Pauline 2 | Antoine 3 |  Ines 2 |  Pauline 3 |
 
 
 ## Plan de travail
