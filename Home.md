@@ -15,10 +15,10 @@ Ce wiki est un template qui vous est proposé afin de réaliser le wiki document
 
 |   | DNS  | Web  | Services internes  | Mail  | VoIP  | Prototype   |
 |---|---|---|---|---|---|---|
-| **Analyse**  | Toto (2*)  | Tutu (3*)  | <nom étudiant>  | <nom étudiant>  | <nom étudiant>  | <nom étudiant>  |
-| **Configuration**  |   |   |   |   |   |   |
-| **Documentation**  |   |   |   |   |   |   |
-| **Sécurisation**  |   |   |   |   |   |   |
+| **Analyse**  | Antoine  | Ines  | Pauline  | Antoine  | Ines  | Pauline  |
+| **Configuration**  | Pauline | Antoine | Ines | Pauline  | Antoine  |  Ines |
+| **Documentation**  |  Ines | Pauline | Antoine  |  Ines |  Pauline |  Antoine |
+| **Sécurisation**  | Antoine | Ines | Pauline  | Antoine  |  Ines |  Pauline |
 
 
 ## Plan de travail
