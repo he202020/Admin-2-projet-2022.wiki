@@ -4,8 +4,10 @@ Ce wiki est un template qui vous est proposé afin de réaliser le wiki document
 
 ## Informations sur le groupe
 
-* Membres du groupe
-* Lien vers le Docker Hub
+* Antoine Geonet
+* Pauline Vanderhulst
+* Inès Geurts
+* https://hub.docker.com/r/pau02102/admin2
 
 ## Répartition des tâches
 
