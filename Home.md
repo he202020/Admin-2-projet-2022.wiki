@@ -23,17 +23,8 @@ Ce wiki est un template qui vous est proposé afin de réaliser le wiki document
 
 ## Plan de travail
 
-| Semaine  | A terminer  |
-|---|---|
-| S4  | Mise en place des outils  |
-| S5  | Configuration DNS   |
-| S6  |  |
-| S7  |   |
-| S8  |   |
-| S9  |   |
-| S10  |   |
-| S11  |   |
-| S12  |   |
-| Examen  |   |
+[Plan de travail.docx](https://github.com/he202020/Admin-2-projet-2022/files/8326019/Plan.de.travail.docx)
+
+
 
 
