@@ -4,6 +4,8 @@ Ce wiki est un template qui vous est proposé afin de réaliser le wiki document
 
 ## Informations sur le groupe
 
+2TL2-4
+
 * Antoine Geonet
 * Pauline Vanderhulst
 * Inès Geurts
