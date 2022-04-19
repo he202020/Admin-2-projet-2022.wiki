@@ -19,7 +19,7 @@ Ce wiki est un template qui vous est proposé afin de réaliser le wiki document
 |---|---|---|---|---|---|---|
 | **Analyse**  | Antoine 2  | Ines 3  | Pauline 2  | Antoine 3 | Ines 2 | Pauline 3 |
 | **Configuration**  | Pauline 2 | Antoine 2 | Ines 3 | Pauline 3 | Antoine 3 |  Ines 2 |
-| **Documentation**  | Ines 2 | Pauline 3 | Antoine 3 |  Ines 3 |  Pauline 2 |  Antoine 2 |
+| **Documentation**  | Antoine 2 | Pauline 3 | Ines 3 |  Ines 3 |  Pauline 2 |  Antoine 2 |
 | **Sécurisation**  | Antoine 2 | Ines 3 | Pauline 2 | Antoine 3 |  Ines 2 |  Pauline 3 |
 
 
